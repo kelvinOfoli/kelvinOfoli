@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280" role="img" aria-labelledby="title">
+  <title id="title">Guess the Number — illustrated terminal prompt</title>
+  <rect width="480" height="280" rx="12" fill="#1d2326"/>
+  <rect x="49" y="35" width="382" height="182" rx="12" fill="#151a1c" stroke="#394449"/>
+  <path d="M49 66h382" stroke="#394449"/>
+  <circle cx="69" cy="51" r="4" fill="#e8b66a"/><circle cx="84" cy="51" r="4" fill="#bfcbb8"/><circle cx="99" cy="51" r="4" fill="#718170"/>
+  <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20">
+    <text x="73" y="107" fill="#bfcbb8">$ guess-the-number</text>
+    <text x="73" y="144" fill="#f4efe6">Your guess: <tspan fill="#e8b66a">68</tspan></text>
+    <text x="73" y="183" fill="#bfcbb8">warmth</text>
+  </g>
+  <rect x="167" y="169" width="186" height="15" rx="4" fill="#30393b"/><rect x="167" y="169" width="148" height="15" rx="4" fill="#e8b66a"/>
+  <text x="240" y="254" text-anchor="middle" fill="#b5c0c2" font-family="Helvetica,Arial,sans-serif" font-size="13" letter-spacing="3">SMALL GAME. BIG CHARACTER.</text>
+</svg>
