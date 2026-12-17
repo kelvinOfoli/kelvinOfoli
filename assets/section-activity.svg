@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-labelledby="title desc">
+<title id="title">03 — Activity</title>
+<desc id="desc">an orange snake eats my contribution graph</desc>
+<style>.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}.disp{font-family:'SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif;font-weight:900}.bold{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.blink{animation:blink 1.05s steps(1) infinite}@keyframes blink{50%{opacity:0}}.tw{animation:tw 3.2s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.12}50%{opacity:.95}}.pulse{animation:pulse 4.5s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="ln" x1="336" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#ff6b1a"/><stop offset="1" stop-color="#ff6b1a" stop-opacity="0"/></linearGradient></defs>
+<text x="2" y="70" class="disp" font-size="70" fill="none" stroke="#ff6b1a" stroke-width="1.6" textLength="86" lengthAdjust="spacingAndGlyphs">03</text>
+<text x="112" y="46" class="disp" font-size="30" letter-spacing="4" fill="#ff6b1a" textLength="196" lengthAdjust="spacing">ACTIVITY</text>
+<text x="113" y="74" class="mono" font-size="14" fill="#b4805a">an orange snake eats my contribution graph</text>
+<rect x="336" y="34" width="864" height="2" fill="url(#ln)"/>
+<rect x="330" y="31" width="8" height="8" fill="#ff6b1a" transform="rotate(45 334 35)"/>
+</svg>

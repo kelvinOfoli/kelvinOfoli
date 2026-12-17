@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420" role="img" aria-labelledby="title desc">
+<title id="title">Witty</title>
+<desc id="desc">Witty: a playground for animations, Skia and visual experiments in React Native.</desc>
+<style>.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}.disp{font-family:'SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif;font-weight:900}.bold{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.blink{animation:blink 1.05s steps(1) infinite}@keyframes blink{50%{opacity:0}}.tw{animation:tw 3.2s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.12}50%{opacity:.95}}.pulse{animation:pulse 4.5s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}.flow{animation:flow 1.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}</style>
+<defs>
+<linearGradient id="edge" x1="0" y1="0" x2="600" y2="420" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#ff9a4d"/><stop offset=".45" stop-color="#ff6b1a" stop-opacity=".28"/><stop offset="1" stop-color="#ff6b1a" stop-opacity=".12"/></linearGradient>
+<radialGradient id="glow" cx="300" cy="150" r="320" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#ff6b1a" stop-opacity=".3"/><stop offset="1" stop-color="#ff6b1a" stop-opacity="0"/></radialGradient>
+<clipPath id="artclip"><path d="M23 1.5h554a21.5 21.5 0 0 1 21.5 21.5v197H1.5V23A21.5 21.5 0 0 1 23 1.5z"/></clipPath>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".07"/></pattern>
+</defs>
+<rect x="1" y="1" width="598" height="418" rx="22" fill="#100a07"/>
+<g clip-path="url(#artclip)">
+<rect width="600" height="220" fill="#180e08"/><rect width="600" height="220" fill="url(#dots)"/><rect width="600" height="220" fill="url(#glow)"/>
+<defs>
+<linearGradient id="wv" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff3d00"/><stop offset=".5" stop-color="#ffa53d"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+<radialGradient id="ball" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#fff1d6"/><stop offset=".4" stop-color="#ffa53d"/><stop offset="1" stop-color="#ff4d0d"/></radialGradient>
+<filter id="bl" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<path d="M-20 152C70 152 110 58 195 58S315 170 400 170 525 80 620 80" fill="none" stroke="#ff6b1a" stroke-opacity=".14" stroke-width="30" stroke-linecap="round"/>
+<path d="M-20 152C70 152 110 58 195 58S315 170 400 170 525 80 620 80" fill="none" stroke="url(#wv)" stroke-width="2.5"/>
+<path d="M-20 152C70 152 110 58 195 58S315 170 400 170 525 80 620 80" transform="translate(0 32)" fill="none" stroke="#ff8a3d" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 9" class="flow"/>
+<path d="M-20 152C70 152 110 58 195 58S315 170 400 170 525 80 620 80" transform="translate(0 -32)" fill="none" stroke="#ff8a3d" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="3 9" class="flow"/>
+<circle cx="112" cy="70" r="4" fill="#ffd27a" class="pulse"/><circle cx="300" cy="196" r="3" fill="#ff8a3d" class="pulse" style="animation-delay:-2s"/>
+<rect x="460" y="150" width="44" height="44" rx="13" fill="none" stroke="#ffd27a" stroke-width="2.5">
+<animateTransform attributeName="transform" type="rotate" values="0 482 172;104 482 172;84 482 172;92 482 172;90 482 172;90 482 172" keyTimes="0;.18;.26;.33;.4;1" dur="3s" repeatCount="indefinite"/></rect>
+<g><circle r="30" fill="#ff6b1a" opacity=".6" filter="url(#bl)"/><circle r="15" fill="url(#ball)"/>
+<animateMotion dur="4.6s" repeatCount="indefinite" keyPoints=".07;.93;.07" keyTimes="0;.5;1" calcMode="spline" keySplines=".65 0 .35 1;.65 0 .35 1" path="M-20 152C70 152 110 58 195 58S315 170 400 170 525 80 620 80"/></g>
+</g>
+<line x1="1.5" y1="220" x2="598.5" y2="220" stroke="#ff6b1a" stroke-opacity=".3"/>
+<rect x="1" y="1" width="598" height="418" rx="22" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<text x="30" y="44" class="mono" font-size="14" letter-spacing="3" fill="#ff8a3d">02 / MOTION</text>
+<g transform="translate(554 38)"><circle r="18" fill="#0c0806" fill-opacity=".7" stroke="#ff8a3d" stroke-opacity=".7"/>
+<path d="M-5 5 5-5M-3-5h8v8" fill="none" stroke="#ffb36b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="30" y="274" class="disp" font-size="38" letter-spacing="-.5" fill="#fff4ea">Witty</text>
+<text class="sans" font-size="19.5" fill="#cdb3a0"><tspan x="30" y="310">A playground for motion and interaction:</tspan><tspan x="30" y="337">animations, Skia, and visual experiments.</tspan></text>
+<rect x="30" y="364" width="118" height="30" rx="15" fill="#ff6b1a" fill-opacity=".12" stroke="#ff8a3d" stroke-opacity=".5"/><text x="44" y="384" class="mono" font-size="13" fill="#ffb36b" textLength="88" lengthAdjust="spacing">TYPESCRIPT</text><rect x="158" y="364" width="136" height="30" rx="15" fill="#ff6b1a" fill-opacity=".12" stroke="#ff8a3d" stroke-opacity=".5"/><text x="172" y="384" class="mono" font-size="13" fill="#ffb36b" textLength="106" lengthAdjust="spacing">REACT NATIVE</text><rect x="304" y="364" width="64" height="30" rx="15" fill="#ff6b1a" fill-opacity=".12" stroke="#ff8a3d" stroke-opacity=".5"/><text x="318" y="384" class="mono" font-size="13" fill="#ffb36b" textLength="34" lengthAdjust="spacing">SKIA</text>
+</svg>
